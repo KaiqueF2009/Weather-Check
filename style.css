@@ -32,7 +32,7 @@
         width: 30px;
     }
     .humidity, .wind{
-        font-size: 20px;
+        font-size: 18px;
     }
     .col p:last-child{
         font-size: 12px;
@@ -129,15 +129,19 @@ body{
     align-items: center;
     gap: 12px;
     min-width: 0;
+    overflow: hidden;
 }
+
 .col img{
     width: 40px ;
     flex-shrink: 0;
 }
 .humidity, .wind{
-    font-size: 28px ;
+    font-size: clamp(18px, 5.5vw, 28px);
     margin-top: -6px;
     white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 .weather{
     display: none;
